@@ -13,7 +13,8 @@ and gives you a link to watch it, render the MP4 and keep editing.
   link to each video.
 - **`make-video` skill.** "Make a 20-second vertical promo for our oat latte." Claude picks the
   studio, reads its brand once, writes the composition, saves a version and ends with the link.
-  It also edits videos you already have.
+  It also edits videos you already have, starts new ones from your organization's templates, and
+  saves a video you like as a template.
 - **`brand-kit` skill.** "Set up our brand from acme.com." Claude builds a design system
   (colours, type, logos, fonts, rules) and attaches it to a studio, so every video follows it.
 - **HyperFrames by HeyGen**, installed alongside as a dependency, which teaches Claude how to
@@ -90,6 +91,9 @@ to. The skills work with either.
 - "Set up our brand from https://example.com and use it in the Launches studio."
 - "Make a 15-second landscape intro for our product launch in the Launches studio."
 - "In the oat latte video, make the last scene say Try it today."
+- "Save that video as a template called Drink of the week. The drink, its price and the last line
+  change each time."
+- "Make next week's Drink of the week, about the iced matcha."
 
 ## Watch renders in Claude Code
 
