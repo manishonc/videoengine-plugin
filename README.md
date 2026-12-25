@@ -122,7 +122,7 @@ It shows a code and opens a page to approve it. Then leave this running:
 npx github:manishonc/videoengine-plugin start
 ```
 
-On a video's page in AI Video Engine, pick **My computer** before **Render MP4**. The MP4 goes
+On a video's page in AI Video Engine, pick **My computer** before **Make MP4**. The MP4 goes
 back to the video page, ready to download or publish. The first run downloads the Chrome and
 FFmpeg versions our servers use (about 250 MB), so a video looks the same wherever it renders.
 
